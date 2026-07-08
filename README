@@ -1,0 +1,15 @@
+Installationer som krävs:
+Node.js
+.NET SDK
+Git
+
+Starta projektet
+Backend:
+cd backend
+dotnet restore
+dotnet run
+
+Frontend:
+cd Frontend
+npm install
+npm start
